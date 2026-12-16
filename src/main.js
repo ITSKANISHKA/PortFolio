@@ -8,7 +8,7 @@ import Lenis from 'lenis';
 import { Brain } from './core.js';
 
 // Put your email here to show it in the contact section. Left empty, GitHub is shown instead.
-const CONFIG = { email: '' };
+const CONFIG = { email: 'Itskanishka.06@gmail.com' };
 
 gsap.registerPlugin(ScrollTrigger);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
